@@ -12,7 +12,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/projects")
-@CrossOrigin(origins = "https://localhost:5173,https://portfolio-frontend-6yue.onrender.com") // allow React dev server
+@CrossOrigin(origins = {
+        "http://localhost:5175",
+        "https://portfolio-frontend-6yue.onrender.com"
+})
 public class ProjectController {
 
     private final ProjectService service;
